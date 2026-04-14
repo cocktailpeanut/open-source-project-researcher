@@ -1,0 +1,13 @@
+{
+  "title": "Open source project researcher",
+  "description": "Research the project for compatibility and security issues.",
+  "path": "tasks",
+  "target": "api",
+  "inputs": [
+    {
+      "name": "url",
+      "label": "Url",
+      "required": true
+    }
+  ]
+}
